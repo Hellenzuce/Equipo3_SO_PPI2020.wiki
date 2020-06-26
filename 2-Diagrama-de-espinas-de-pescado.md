@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Hellenzuce/Equipo3_SO_PPI2020/master/DiagramaEspinas.PNG)
