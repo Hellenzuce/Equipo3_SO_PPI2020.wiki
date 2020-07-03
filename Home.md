@@ -1,4 +1,4 @@
-# # Combatiendo mis bacterias 
+# Combatiendo mis bacterias 
 
 ## Integrantes
 
