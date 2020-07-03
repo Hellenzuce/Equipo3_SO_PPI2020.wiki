@@ -7,5 +7,6 @@
 * Maria Fernanda Correa Campero
 * Manuela Vasquez Machado
 
+# Diagrama espina de pescado 
 
 
