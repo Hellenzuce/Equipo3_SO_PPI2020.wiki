@@ -1,6 +1,11 @@
-# Combatiendo mis bacterias 
+# COMBATIENDO MIS BACTERIAS
 
-## Integrantes
+## INTEGRANTES:
+
+* Hellen Tangarife Sucerquia
+* Jimena Higuita Giraldo
+* Maria Fernanda Correa Campero
+* Manuela Vasquez Machado
 
 
 
