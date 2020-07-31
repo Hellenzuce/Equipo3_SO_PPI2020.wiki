@@ -1,6 +1,6 @@
 # PROTOTIPO DE BAJA FIDELIDAD 
 [ PROTOTIPO](https://marvelapp.com/prototype/125jgh3j)
-# HISTORIA DE USUARIO 
+![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/HISTORIAL%202.PNG)
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/HISTORIAL.PNG)
 # MAPA DE USUARIO 
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/MAPA%20DE%20USUARIO.jpg)
