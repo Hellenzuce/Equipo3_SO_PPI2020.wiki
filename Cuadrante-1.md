@@ -10,7 +10,9 @@ En la actualidad existen infinitas enfermedades que son un riesgo para la vida h
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/interesados.PNG)
 
 ## ESPECIFICACIÓN DE LOS INTERESADOS 
+### INTERESADO 1:
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/especificaci%C3%B3n%20de%20los%20interesados.PNG)
+### INTERESADO 2:
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/especificaci%C3%B3n%20de%20los%20interesados%202.PNG)
 
 ## VISIÓN DEL PRODUCTO 
