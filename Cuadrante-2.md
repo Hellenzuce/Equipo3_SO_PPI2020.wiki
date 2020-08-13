@@ -3,7 +3,7 @@
 # MAPA DE USUARIO 
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/MAPA%20DE%20USUARIO.jpg)
 # PROTOTIPO 
-[Prototipo ](https://marvelapp.com/prototype/125jgh3j)
+[PROTOTIPO ](https://marvelapp.com/prototype/125jgh3j)
 # VALIDACIÓN DE USUARIOS 
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/validacion.PNG)
 # METODOLOGIA OOUX
