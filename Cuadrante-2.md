@@ -1,5 +1,5 @@
 # HISTORIA DE USUARIO Y CRITERIOS DE ACEPTACIÓN 
-![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/HISTORIAL%202.PNG)
+![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/Historial.PNG)
 # MAPA DE USUARIO 
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/MAPA%20DE%20USUARIO.jpg)
 # PROTOTIPO 
