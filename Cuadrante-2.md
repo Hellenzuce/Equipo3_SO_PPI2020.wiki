@@ -10,5 +10,6 @@
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/metodologia.PNG)
 # FLUJO DE TAREAS
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/Diagrama%20en%20blanco.png)
+![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/Diagrama%20en%20blanco%20(1).png)
 
 
