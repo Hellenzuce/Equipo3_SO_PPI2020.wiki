@@ -8,5 +8,7 @@
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/validacion.PNG)
 # METODOLOGIA OOUX
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/metodologia.PNG)
+# FLUJO DE TAREAS
+![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/Diagrama%20en%20blanco.png)
 
 
