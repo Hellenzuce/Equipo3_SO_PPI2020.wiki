@@ -3,7 +3,7 @@
 URL
 
 # Modelo entidad relación
-![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/Diagrama%20del%20proyecto%20.png)
+![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/diagrama%202.0.png)
 
 # Modelo relacional 
 ![](https://github.com/Hellenzuce/Equipo3_SO_PPI2020/blob/master/Modelo%20relacional.%20proyecto.png)
